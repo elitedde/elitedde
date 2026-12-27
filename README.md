@@ -10,7 +10,7 @@ I studied Computer Engineering at [Politecnico di Torino](https://www.polito.it/
 
 PSA tests can be weeks or years apart. Using data from 85,000 patients, I compared resampling the measurements at regular intervals with keeping the original visits and modelling the gaps between them.
 
-The model I selected was a two-layer bidirectional GRU. It used age, PSA, time since the previous test and the change in PSA. It achieved **89% accuracy** on 17,002 held-out patient sequences. About 36% of the test set had a recorded prostate cancer diagnosis.
+The held-out test set contained 17,002 patient sequences, about 36% labelled positive. Across six runs, the LSTM using age, PSA, time between visits and change in PSA averaged **87.8% sensitivity** and **90.0% specificity** (Table 7.4 of my thesis).
 
 [Classical baselines](https://github.com/ML4ITS/prostate-cancer-prediction/tree/main/Baseline) · [Resampled sequences](https://github.com/ML4ITS/prostate-cancer-prediction/tree/main/Models_1) · [Irregular sequences](https://github.com/ML4ITS/prostate-cancer-prediction/tree/main/Models_2)
 
