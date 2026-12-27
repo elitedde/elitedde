@@ -1,35 +1,18 @@
-# Hi, I'm Elisa 👋
+# Elisa Tedde
 
-**AI Engineer** in the R&D team at [Nielsen](https://www.nielsen.com/), where I build production ML pipelines for **Total Audience Measurement (TAM)** — the system that measures who watches what, when, and on which device across TV and digital platforms. 4+ years of experience designing and deploying data-intensive systems at scale across multiple international markets.
+I work in R&D at [Nielsen](https://www.nielsen.com/), where I develop and validate machine learning models for audience measurement. One question I work on is how to estimate who in a household is watching when several people share a TV.
 
-Beyond audience measurement, I have a strong interest in **healthcare AI** and **time series analysis** — from irregular medical measurements to energy forecasting.
+I studied Computer Engineering at [Politecnico di Torino](https://www.polito.it/) and wrote my master's thesis with the [ML4ITS group](https://github.com/ML4ITS) at NTNU in Norway.
 
-MSc in Computer Engineering from [Politecnico di Torino](https://www.polito.it/), with a thesis on cancer prediction from irregular time series data carried out at [NTNU](https://www.ntnu.edu/) within the [ML4ITS](https://github.com/ML4ITS) research group.
+## Master's thesis
 
-## Tech Stack
+[Assessing prostate cancer risk from PSA measurements](https://github.com/ML4ITS/prostate-cancer-prediction)
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Spark](https://img.shields.io/badge/-Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=openjdk&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+PSA tests can be weeks or years apart. I compared models that use the time between tests directly with models that require measurements at regular intervals.
 
-## Featured Projects
+## Selected university projects
 
-🔬 **[Prostate Cancer Risk Prediction](https://github.com/ML4ITS/prostate-cancer-prediction)** — MSc thesis: predicting cancer risk from irregular PSA time series using LSTM, CNN, ROCKET, and classical ML baselines. 84K+ patients.
-
-⚡ **[Nordic Energy Imbalance Forecasting](https://github.com/elitedde/energy-imbalance-forecasting)** — Deep learning forecasting of mFRR reserve needs for the Nordic energy grid (NO1 area).
-
-🧠 **[Deep Learning from Scratch](https://github.com/elitedde/deep-learning-from-scratch)** — Neural networks from scratch, variational autoencoders for MNIST generation, multivariate time series forecasting.
-
-⚙️ **[EZShop POS System](https://github.com/elitedde/ezshop-pos-system)** — Full SDLC team project: requirements → design → Java implementation → unit/integration testing → delivery.
-
-🌐 **[Survey Web App](https://github.com/elitedde/survey-web-app)** — Full-stack survey platform with React frontend, Node.js/Express REST API, and SQLite persistence.
-
-## Focus Areas
-
-`Healthcare AI` · `Medical Time Series` · `Irregular Time Series` · `Audience Measurement` · `Energy Forecasting` · `Production ML Pipelines`
+- [Energy imbalance forecasting](https://github.com/elitedde/energy-imbalance-forecasting) · Forecasting the gap between electricity supply and demand in southern Norway using historical imbalances and production plans.
+- [Deep learning from scratch](https://github.com/elitedde/deep-learning-from-scratch) · My implementation of forward and backward propagation in Python, along with experiments on autoencoders.
+- [EZShop](https://github.com/elitedde/ezshop-pos-system) · A point-of-sale system built in Java by a team of four. The repository includes our requirements, design decisions and integration tests.
+- [Survey web app](https://github.com/elitedde/survey-web-app) · A React and Express app for creating surveys and collecting anonymous responses, with SQLite for storage.
