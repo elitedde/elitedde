@@ -1,8 +1,8 @@
 # Hi, I'm Elisa 👋
 
-**AI Engineer** with 4+ years of experience in applied machine learning and data engineering at [Nielsen](https://www.nielsen.com/).
+**AI Engineer** in the R&D team at [Nielsen](https://www.nielsen.com/), where I build production ML pipelines for **Total Audience Measurement (TAM)** — the system that measures who watches what, when, and on which device across TV and digital platforms. 4+ years of experience designing and deploying data-intensive systems at scale.
 
-I focus on building production ML systems, with a strong interest in **healthcare AI** and **time series analysis** — from irregular medical measurements to energy forecasting and audience measurement pipelines.
+Beyond audience measurement, I have a strong interest in **healthcare AI** and **time series analysis** — from irregular medical measurements to energy forecasting.
 
 MSc in Computer Engineering from [Politecnico di Torino](https://www.polito.it/), with a thesis on cancer prediction from irregular time series data carried out at [NTNU](https://www.ntnu.edu/) within the [ML4ITS](https://github.com/ML4ITS) research group.
 
