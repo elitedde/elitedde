@@ -4,7 +4,7 @@
 
 I focus on building production ML systems, with a strong interest in **healthcare AI** and **time series analysis** — from irregular medical measurements to energy forecasting and audience measurement pipelines.
 
-MSc graduate from [NTNU](https://www.ntnu.edu/) with a thesis on cancer prediction from irregular time series data, carried out within the [ML4ITS](https://github.com/ML4ITS) research group.
+MSc in Computer Engineering from [Politecnico di Torino](https://www.polito.it/), with a thesis on cancer prediction from irregular time series data carried out at [NTNU](https://www.ntnu.edu/) within the [ML4ITS](https://github.com/ML4ITS) research group.
 
 ## Tech Stack
 
