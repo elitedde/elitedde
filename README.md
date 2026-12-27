@@ -24,11 +24,11 @@ MSc in Computer Engineering from [Politecnico di Torino](https://www.polito.it/)
 
 ⚡ **[Nordic Energy Imbalance Forecasting](https://github.com/elitedde/energy-imbalance-forecasting)** — Deep learning forecasting of mFRR reserve needs for the Nordic energy grid (NO1 area).
 
-🧠 **[Deep Learning — NTNU](https://github.com/elitedde/Course-IT3030-Deep-learning)** — Neural networks from scratch, variational autoencoders for MNIST generation, multivariate time series forecasting.
+🧠 **[Deep Learning from Scratch](https://github.com/elitedde/deep-learning-from-scratch)** — Neural networks from scratch, variational autoencoders for MNIST generation, multivariate time series forecasting.
 
-⚙️ **[EZShop — Software Engineering](https://github.com/elitedde/Software-Engineering-project)** — Full SDLC team project: requirements → design → Java implementation → unit/integration testing → delivery.
+⚙️ **[EZShop POS System](https://github.com/elitedde/ezshop-pos-system)** — Full SDLC team project: requirements → design → Java implementation → unit/integration testing → delivery.
 
-🌐 **[Survey Web App](https://github.com/elitedde/Web-application-exam)** — Full-stack survey platform with React frontend, Node.js/Express REST API, and SQLite persistence.
+🌐 **[Survey Web App](https://github.com/elitedde/survey-web-app)** — Full-stack survey platform with React frontend, Node.js/Express REST API, and SQLite persistence.
 
 ## Focus Areas
 
