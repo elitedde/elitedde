@@ -8,7 +8,9 @@ I studied Computer Engineering at [Politecnico di Torino](https://www.polito.it/
 
 [Assessing prostate cancer risk from PSA measurements](https://github.com/ML4ITS/prostate-cancer-prediction)
 
-PSA tests can be weeks or years apart. I compared two ways of handling these gaps in a study of 84,496 patients. One approach resampled the readings at regular intervals. The other kept the original sequence and used the time between visits as an input.
+PSA tests can be weeks or years apart. Using data from 85,000 patients, I compared resampling the measurements at regular intervals with keeping the original visits and modelling the gaps between them.
+
+The model I selected was a two-layer bidirectional GRU. It used age, PSA, time since the previous test and the change in PSA. It achieved **89% accuracy** on 17,002 held-out patient sequences. About 36% of the test set had a recorded prostate cancer diagnosis.
 
 [Classical baselines](https://github.com/ML4ITS/prostate-cancer-prediction/tree/main/Baseline) · [Resampled sequences](https://github.com/ML4ITS/prostate-cancer-prediction/tree/main/Models_1) · [Irregular sequences](https://github.com/ML4ITS/prostate-cancer-prediction/tree/main/Models_2)
 
