@@ -1,12 +1,14 @@
 # Elisa Tedde
 
-I work in R&D at [Nielsen](https://www.nielsen.com/), where I develop and validate machine learning models for audience measurement. One question I work on is how to estimate who in a household is watching when several people share a TV.
+I work in R&D at [Nielsen](https://www.nielsen.com/), where I develop and validate machine learning models for audience measurement. One problem I work on is estimating who’s watching when several people share a TV.
 
-I studied Computer Engineering at [Politecnico di Torino](https://www.polito.it/) and wrote my master's thesis with the [ML4ITS group](https://github.com/ML4ITS) at NTNU in Norway.
+My work spans large-scale data processing, predictive modelling and integrating models into production pipelines. I work with local data science teams to evaluate how well these models perform across markets.
+
+I studied Computer Engineering at [Politecnico di Torino](https://www.polito.it/) and wrote my master's thesis on **prostate cancer risk prediction** with the [ML4ITS group](https://github.com/ML4ITS) at NTNU in Norway.
 
 ## Research & applied machine learning
 
-### [Assessing prostate cancer risk from PSA measurements](https://github.com/ML4ITS/prostate-cancer-prediction)
+### 🔬 [Prostate cancer risk from PSA measurements](https://github.com/ML4ITS/prostate-cancer-prediction)
 
 PSA tests can be weeks or years apart. Using data from 85,000 patients, I compared resampling the measurements at regular intervals with keeping the original visits and modelling the gaps between them.
 
