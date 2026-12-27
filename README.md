@@ -10,7 +10,7 @@ I studied Computer Engineering at [Politecnico di Torino](https://www.polito.it/
 
 PSA tests can be weeks or years apart. I compared two ways of handling these gaps in a study of 84,496 patients. One approach resampled the readings at regular intervals. The other kept the original sequence and used the time between visits as an input.
 
-[Baseline results](https://github.com/ML4ITS/prostate-cancer-prediction/blob/HEAD/Baseline/results/case3/results.txt) · [Sequence models](https://github.com/ML4ITS/prostate-cancer-prediction/tree/HEAD/Models_2)
+[Classical baselines](https://github.com/ML4ITS/prostate-cancer-prediction/tree/main/Baseline) · [Resampled sequences](https://github.com/ML4ITS/prostate-cancer-prediction/tree/main/Models_1) · [Irregular sequences](https://github.com/ML4ITS/prostate-cancer-prediction/tree/main/Models_2)
 
 ## Selected projects
 
