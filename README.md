@@ -1,6 +1,6 @@
 # Hi, I'm Elisa 👋
 
-**AI Engineer** in the R&D team at [Nielsen](https://www.nielsen.com/), where I build production ML pipelines for **Total Audience Measurement (TAM)** — the system that measures who watches what, when, and on which device across TV and digital platforms. 4+ years of experience designing and deploying data-intensive systems at scale.
+**AI Engineer** in the R&D team at [Nielsen](https://www.nielsen.com/), where I build production ML pipelines for **Total Audience Measurement (TAM)** — the system that measures who watches what, when, and on which device across TV and digital platforms. 4+ years of experience designing and deploying data-intensive systems at scale across multiple international markets.
 
 Beyond audience measurement, I have a strong interest in **healthcare AI** and **time series analysis** — from irregular medical measurements to energy forecasting.
 
