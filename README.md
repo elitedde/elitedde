@@ -22,6 +22,8 @@ MSc graduate from [NTNU](https://www.ntnu.edu/) with a thesis on cancer predicti
 
 🔬 **[Prostate Cancer Risk Prediction](https://github.com/ML4ITS/prostate-cancer-prediction)** — MSc thesis: predicting cancer risk from irregular PSA time series using LSTM, CNN, ROCKET, and classical ML baselines. 84K+ patients.
 
+⚡ **[Nordic Energy Imbalance Forecasting](https://github.com/elitedde/energy-imbalance-forecasting)** — Deep learning forecasting of mFRR reserve needs for the Nordic energy grid (NO1 area).
+
 🧠 **[Deep Learning — NTNU](https://github.com/elitedde/Course-IT3030-Deep-learning)** — Neural networks from scratch, variational autoencoders for MNIST generation, multivariate time series forecasting.
 
 ⚙️ **[EZShop — Software Engineering](https://github.com/elitedde/Software-Engineering-project)** — Full SDLC team project: requirements → design → Java implementation → unit/integration testing → delivery.
