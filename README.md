@@ -8,11 +8,13 @@ I studied Computer Engineering at [Politecnico di Torino](https://www.polito.it/
 
 [Assessing prostate cancer risk from PSA measurements](https://github.com/ML4ITS/prostate-cancer-prediction)
 
-PSA tests can be weeks or years apart. I compared models that use the time between tests directly with models that require measurements at regular intervals.
+PSA tests can be weeks or years apart. I compared two ways of handling these gaps in a study of 84,496 patients. One approach resampled the readings at regular intervals. The other kept the original sequence and used the time between visits as an input.
 
-## Selected university projects
+[Baseline results](https://github.com/ML4ITS/prostate-cancer-prediction/blob/HEAD/Baseline/results/case3/results.txt) · [Sequence models](https://github.com/ML4ITS/prostate-cancer-prediction/tree/HEAD/Models_2)
+
+## Selected projects
 
 - [Energy imbalance forecasting](https://github.com/elitedde/energy-imbalance-forecasting) · Forecasting the gap between electricity supply and demand in southern Norway using historical imbalances and production plans.
 - [Deep learning from scratch](https://github.com/elitedde/deep-learning-from-scratch) · My implementation of forward and backward propagation in Python, along with experiments on autoencoders.
 - [EZShop](https://github.com/elitedde/ezshop-pos-system) · A point-of-sale system built in Java by a team of four. The repository includes our requirements, design decisions and integration tests.
-- [Survey web app](https://github.com/elitedde/survey-web-app) · A React and Express app for creating surveys and collecting anonymous responses, with SQLite for storage.
+- [Survey web app](https://github.com/elitedde/survey-web-app) · A React and Express app for creating surveys and collecting responses under a username, with SQLite for storage.
